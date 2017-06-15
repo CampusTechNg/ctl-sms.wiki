@@ -10,7 +10,7 @@ The wiki pages are written in Markdown. A simple Google search can be helpful. F
 
 For an overview of how tasks are managed visit [Workflows & Strategies](/CampusTechNg/ctl-sms/wiki/Workflows-&-Strategies).
 
-For user requirements the project should meet, visit [User Requirements] (/CampusTechNg/ctl-sms/wiki/User-Requirements).
+For user requirements the project should meet, visit [User Requirements](/CampusTechNg/ctl-sms/wiki/User-Requirements).
 
 Our active "TO DO" list is on [Asana](https://app.asana.com/0/201852660656677/201852660656677).
 
