@@ -16,6 +16,6 @@ Our active "TO DO" list is on [Asana](https://app.asana.com/0/201852660656677/20
 
 #Before You Start Coding
 
-Please acquaint yourself with our [software architecture](/CampusTechNg/ctl-sms/wiki/Software-Architecture). This is **MIGHTILY IMPORTANT**!!!
+Please acquaint yourself with our [system architecture](/CampusTechNg/ctl-sms/wiki/System-Architecture).
 
 Go through our [coding guidelines](/CampusTechNg/ctl-sms/wiki/Coding-Guidelines).
