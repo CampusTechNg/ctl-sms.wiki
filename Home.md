@@ -16,6 +16,4 @@ Our active "TO DO" list will be on Asana or Trello.
 
 #Before You Start Coding
 
-Please acquaint yourself with our [system architecture](/CampusTechNg/ctl-sms/wiki/System-Architecture).
-
 Coding guidelines will be discussed later.
