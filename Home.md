@@ -12,7 +12,7 @@ For an overview of how tasks are managed visit [Workflows & Strategies](/CampusT
 
 For user requirements the project should meet, visit [User Requirements](/CampusTechNg/ctl-sms/wiki/User-Requirements).
 
-Our active "TO DO" list will be on Asana or Trello.
+Our active "TO DO" list will be on [Asana](https://app.asana.com/0/367385561631234/board) and/or [Trello](https://trello.com/boltsmsteam2). Why the two? Because we are still trying to see which works well for the project.
 
 # Before You Start Coding
 
