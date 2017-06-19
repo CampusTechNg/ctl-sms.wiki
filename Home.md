@@ -12,7 +12,7 @@ For an overview of how tasks are managed visit [Workflows & Strategies](/CampusT
 
 For user requirements the project should meet, visit [User Requirements](/CampusTechNg/ctl-sms/wiki/User-Requirements).
 
-Our active "TO DO" list is on [Asana](https://app.asana.com/0/201852660656677/201852660656677).
+Our active "TO DO" list will be on Asana or Trello.
 
 #Before You Start Coding
 
