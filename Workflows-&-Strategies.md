@@ -6,8 +6,7 @@ For a quick introduction to kanban, a simple version of its wikipedia article is
 
 In a Kanban system, columns are used to split projects into categories and cards are used to split the columns into smaller chunks. Columns are arranged in order of hierarchy and cards travels from columns to columns until they reach the column with the highest hierarchy.
 
-###Strategies
-===
+### Strategies
 
 We are going to use an iterative model of development for this project. In other words, our development processes will be done in cycles.
 
