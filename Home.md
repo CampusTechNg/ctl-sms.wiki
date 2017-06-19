@@ -1,6 +1,6 @@
 Welcome to the ctl-sms wiki!
 
-#Introduction
+# Introduction
 
 Ctl-sms aims to deliver a comprehensive and robust content management system directed at institutions like schools and colleges.
 
