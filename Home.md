@@ -18,4 +18,4 @@ Our active "TO DO" list will be on Asana or Trello.
 
 Please acquaint yourself with our [system architecture](/CampusTechNg/ctl-sms/wiki/System-Architecture).
 
-Go through our [coding guidelines](/CampusTechNg/ctl-sms/wiki/Coding-Guidelines).
+Coding guidelines will be discussed later.
