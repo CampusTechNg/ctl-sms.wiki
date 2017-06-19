@@ -4,7 +4,7 @@ Welcome to the ctl-sms wiki!
 
 Ctl-sms aims to deliver a comprehensive and robust content management system directed at institutions like schools and colleges.
 
-#What You Need to Know
+# What You Need to Know
 
 The wiki pages are written in Markdown. A simple Google search can be helpful. For a quick tutorial, go [here] (http://daringfireball.net/projects/markdown/syntax.php).
 
@@ -14,6 +14,6 @@ For user requirements the project should meet, visit [User Requirements](/Campus
 
 Our active "TO DO" list will be on Asana or Trello.
 
-#Before You Start Coding
+# Before You Start Coding
 
 Coding guidelines will be discussed later.
