@@ -1,7 +1,7 @@
-##Introduction  
+## Introduction  
 This page describes the requirements that have to be met by the system.
 
-##Table of Content
+## Table of Content
 * [Student Registration](#student-registration)
 	* [Inquiry](#inquiry)
 	* [Registration](#registration)
