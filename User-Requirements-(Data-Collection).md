@@ -5,21 +5,27 @@ This page describes the requirements that have to be met by the project during t
 * [Student Registration](#student-registration)
 	* [Inquiry](#inquiry)
 	* [Registration](#registration)
-* [Student Registration](#student-registration)
 * [Student Timeline](#student-timeline)
-* [Attendance System](#attendance-system)
+* [Guardian Registration](#guardian-registration)
+* [Staff Registration](#staff-registration)
 * [Academic Session](#academic-session)
 * [Batch/Class-System](batchclass-system)
 * [Course System](#course-system)
 * [Student Academic Records](#student-academic-records)
-* [Financials](#financials)
-* [Human Resource](#human-resource)
-* [Access Control](#access-control)
 * [Timetable](#timetable)
-* [Announcement](#announcement)
+* [Calendar Management](#calendar-management)
+* [Attendance System](#attendance-system)
+* [Financials](#financials)
+* [Dashboard](#dashboard)
+* [Notifications](#notifications)
+* [Reminder System](#reminder-system)
+* [Notice Board](#notice-board)
+* [Messaging](#messaging)
+* [Forum](#forum)
+* [File System](#file-system)
 * [Archive](#archive)
 * [Repository Features](#repository-features)
-* [Messaging](#messaging)
+* [Library](#library)
 
 ## Student Registration
 
@@ -74,6 +80,8 @@ Other specific user requests include:
 * The ability to query how many people who inquired on a particular program actually registered for it
 * Students may have accounts linked to their institutions, probably of the format {student-name}@{school-name}.com
 
+## Staff Registration
+
 ## Student Timeline
 
 Specific user requests include:
@@ -114,10 +122,6 @@ Specific user requests include:
 * It should be possible to run basic analytics and generate graph reports for various payment info
 * The system must cater for the fact that each program has a fee attached to it, and allows for scholarships
 
-## Human Resource
-
-## Access Control
-
 ## Timetable
 
 ## Announcement
@@ -145,4 +149,4 @@ Materials like handbooks can be held here.
 Specific user requests include:
 * Students should be able to borrow books. A similar system may allow them buy recommended books.
 
-[Page Top] (#introduction)
+[Page Top](#introduction)
