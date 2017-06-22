@@ -37,13 +37,10 @@ Collect necessary bio info. Collect the purpose of visit or interest of the inqu
 
 Other specific user requests include:
 * The ability to query how many people inquired on a particular subject.
-* The ability to tell what percentage of inquirers turned to actual students.
 
 ### Registration
 
-Please consult the **Application for Admission** form.
-
-Needed pieces of information include:
+Some of the needed pieces of information include:
 * {{Student Bio, same as those collected under [Inquiry](#inquiry)}}
 * Credentials (like Birth certificate)
 * Parent/Guardian Name
