@@ -33,37 +33,11 @@ This covers the registration of current and potential students (inquiry).
 
 ### Inquiry
 
-Data present on the current **Inquiry Form** are:
-* Name (collected in parts, like Surname, First Name, ...)
-* Location *(I guess this should be Address)*
-* Phone number
-* E-mail
-* Remarks *(this should be filled by the staff not visitor)*
-
-Data present on the **Pre-Application Form** are:
-* Date of birth
-* Gender
-* What brought me to NIIT
-	* Advertisement
-		* Newspaper
-		* Internet
-		* TV
-		* Radio
-		* Poster/Banner
-		* Newspaper Insert
-	* NIIT Staff
-	* Others (please specify)
-
-There are other pieces of information on the **Pre-Application Form** that are now *deprecated*. Such data have been ignored here.
-
-Information lacking on both forms that are needed are:
-* Purpose
-* Interest
-* Time in
-* Time out
+Collect necessary bio info. Collect the purpose of visit or interest of the inquirer. Also collect info that helps to determine how the inquirer got to know about the school.
 
 Other specific user requests include:
-* The ability to query how many people inquired on a particular subject
+* The ability to query how many people inquired on a particular subject.
+* The ability to tell what percentage of inquirers turned to actual students.
 
 ### Registration
 
