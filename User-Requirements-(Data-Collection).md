@@ -24,7 +24,6 @@ This page describes the requirements that have to be met by the project during t
 * [Forum](#forum)
 * [File System](#file-system)
 * [Archive](#archive)
-* [Repository Features](#repository-features)
 * [Library](#library)
 
 ## Student Registration
